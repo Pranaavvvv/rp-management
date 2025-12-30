@@ -1,0 +1,31 @@
+# Ignore virtual environment
+venv/
+env/
+ENV/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore ChromaDB data
+chroma_db/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore test files
+*.pdf
+!SYIT_Monika_Report_LaTeX_Template.pdf
+test_papers/
+
+# Ignore logs
+*.log
